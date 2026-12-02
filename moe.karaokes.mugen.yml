@@ -906,8 +906,8 @@ modules:
     sources:
       - type: git
         url: https://gitlab.com/karaokemugen/code/karaokemugen-app
-        commit: 339967fb5a6ad790dd74e8b94cf92bc401f710f1
-        tag: 10.0.8
+        commit: 44c6a3a58e500f3eedc79c7e19c28220e366e1cb
+        tag: 10.0.13
         x-checker-data:
           type: git
           is-main-source: true
